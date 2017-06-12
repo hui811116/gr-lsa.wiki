@@ -4,7 +4,7 @@ Contact:
 
   Author: Huang, Teng-Hui
 
-  Advisor: I-Hsiang Wang
+  Advisor: Prof. I-Hsiang Wang
 
   NIClab
 
